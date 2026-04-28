@@ -1,13 +1,13 @@
 "use client";
 
 import { useEffect } from "react";
-import { Phone, Globe, Award, Mail, MapPin } from "lucide-react";
+import { Phone, Globe, Award, Mail } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { ContactForm } from "@/components/contact-form";
 import { SITE_CONFIG } from "@/lib/constants";
 import { useTranslation } from "@/lib/language-context";
 
-const { agent, locations } = SITE_CONFIG;
+const { agent } = SITE_CONFIG;
 
 export default function ContactPage() {
   const { t } = useTranslation();
@@ -22,12 +22,6 @@ export default function ContactPage() {
       label: t.contact.tollFree,
       value: SITE_CONFIG.phone,
       detail: t.contact.tollFreeDetail,
-    },
-    {
-      icon: Phone,
-      label: t.contact.direct,
-      value: agent.directPhone,
-      detail: t.contact.directDetail,
     },
     {
       icon: Mail,
@@ -96,39 +90,16 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Office Locations */}
+      {/* Service Area */}
       <section className="bg-muted py-20 sm:py-28">
         <div className="mx-auto max-w-6xl px-4 lg:px-8">
-          <div className="text-center mb-12">
+          <div className="text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               {t.contact.locationsTitle}
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
               {t.contact.locationsSubtitle}
             </p>
-          </div>
-          <div className="mx-auto max-w-sm grid grid-cols-1 gap-6">
-            {locations.map((location) => (
-              <Card key={location.name}>
-                <CardContent className="pt-2">
-                  <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
-                    <MapPin className="h-5 w-5 text-primary" />
-                  </div>
-                  <h3 className="text-sm font-semibold text-foreground">
-                    {location.name}
-                  </h3>
-                  {"address" in location && (
-                    <p className="text-sm text-muted-foreground mt-1">
-                      {location.address}
-                    </p>
-                  )}
-                  <p className="text-sm text-muted-foreground">
-                    {location.city}, {location.state}{" "}
-                    {"zip" in location && location.zip}
-                  </p>
-                </CardContent>
-              </Card>
-            ))}
           </div>
         </div>
       </section>

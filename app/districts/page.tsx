@@ -171,7 +171,7 @@ export default function DistrictsPage() {
               {t.districts.scheduleConsultation}
             </Link>
             <div className="text-sm text-muted-foreground">
-              {t.districts.orCallUs} <span className="font-semibold text-foreground">1-800-474-1440</span>
+              {t.districts.orCallUs} <span className="font-semibold text-foreground">956-685-1166</span>
             </div>
           </div>
         </div>

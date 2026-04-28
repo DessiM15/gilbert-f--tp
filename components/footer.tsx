@@ -60,11 +60,7 @@ export function Footer() {
               </p>
               <div className="flex items-center gap-2.5 text-base text-background/80">
                 <Phone className="h-4 w-4 text-primary" />
-                <span>{t.footer.directLabel} {agent.directPhone}</span>
-              </div>
-              <div className="flex items-center gap-2.5 text-base text-background/80">
-                <Phone className="h-4 w-4 text-primary" />
-                <span>{t.footer.officeLabel} {agent.officePhone}</span>
+                <span>{agent.directPhone}</span>
               </div>
             </div>
           </div>

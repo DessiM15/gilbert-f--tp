@@ -330,7 +330,7 @@ const es: Translations = {
     incomeGapDetail:
       "La porción de su salario no cubierta por su pensión",
     incomeGapCta:
-      "¿Quiere cerrar esta brecha? Llame a Robert C. al 682.557.9603 para explorar sus opciones.",
+      "¿Quiere cerrar esta brecha? Llame a Gilbert F. al 956-685-1166 para explorar sus opciones.",
     disclaimer:
       "Esta calculadora proporciona solo estimaciones y no tiene en cuenta los ajustes por costo de vida, penalidades por jubilación anticipada o reglas específicas del plan. Consulte con uno de nuestros asesores para un análisis personalizado.",
     ctaTitle: "¿Desea un Análisis Personalizado?",
@@ -347,18 +347,18 @@ const es: Translations = {
     pageTitle: "Contáctenos",
     pageSubtitle:
       "¿Listo para dar el siguiente paso? Comuníquese para una consulta gratuita y sin compromiso con",
-    tollFree: "Línea Gratuita",
+    tollFree: "Teléfono",
     tollFreeDetail: "Lun-Vie, 8am-6pm",
     direct: "Directo",
-    directDetail: "Contacte a Robert C.",
+    directDetail: "Contacte a Gilbert F.",
     email: "Correo Electrónico",
     emailDetail: "Respondemos dentro de 24 horas",
     website: "Sitio Web",
     websiteDetail: "Conozca más sobre nuestros servicios",
     license: "Licencia",
-    locationsTitle: "Nuestras Ubicaciones",
+    locationsTitle: "Nuestra Área de Servicio",
     locationsSubtitle:
-      "Sirviendo a educadores desde nuestra oficina en Texas.",
+      "Sirviendo a educadores en todo Texas.",
   },
 
   // Formulario de Contacto

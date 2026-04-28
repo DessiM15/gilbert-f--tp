@@ -330,7 +330,7 @@ const en = {
     incomeGapDetail:
       "The portion of your salary not covered by your pension",
     incomeGapCta:
-      "Want to close this gap? Call Robert C. at 682.557.9603 to explore your options.",
+      "Want to close this gap? Call Gilbert F. at 956-685-1166 to explore your options.",
     disclaimer:
       "This calculator provides estimates only and does not account for cost-of-living adjustments, early retirement penalties, or plan-specific rules. Please consult with one of our advisors for a personalized analysis.",
     ctaTitle: "Want a Personalized Analysis?",
@@ -347,18 +347,18 @@ const en = {
     pageTitle: "Contact Us",
     pageSubtitle:
       "Ready to take the next step? Reach out for a free, no-obligation consultation with",
-    tollFree: "Toll-Free",
+    tollFree: "Phone",
     tollFreeDetail: "Mon-Fri, 8am-6pm",
     direct: "Direct",
-    directDetail: "Contact Robert C.",
+    directDetail: "Contact Gilbert F.",
     email: "Email",
     emailDetail: "We respond within 24 hours",
     website: "Website",
     websiteDetail: "Learn more about our services",
     license: "License",
-    locationsTitle: "Our Locations",
+    locationsTitle: "Our Service Area",
     locationsSubtitle:
-      "Serving educators from our Texas office.",
+      "Serving educators across Texas.",
   },
 
   // Contact Form

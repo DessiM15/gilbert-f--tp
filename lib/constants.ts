@@ -3,24 +3,16 @@ export const SITE_CONFIG = {
   description:
     "Expert pension consulting and retirement planning for educators. Maximize your benefits and secure your future.",
   url: "https://tpensions.com",
-  phone: "1-800-474-1440",
-  email: "robert@tpension.com",
+  phone: "956-685-1166",
+  email: "ikfrfrat80@gmail.com",
   agent: {
-    name: "Rigoberto Cuellar",
-    title: "Financial Educator",
-    license: "1654718",
-    directPhone: "682.557.9603",
-    officePhone: "800.474.1440",
+    name: "Gilbert Fonseca",
+    title: "Pension Specialist",
+    license: "TBD",
+    directPhone: "956-685-1166",
+    officePhone: "956-685-1166",
   },
-  locations: [
-    {
-      name: "South Lake Office",
-      address: "330 Morrison Park Dr",
-      city: "South Lake",
-      state: "TX",
-      zip: "76092",
-    },
-  ],
+  locations: [],
 } as const;
 
 export const NAV_LINKS = [
